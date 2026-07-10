@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎉 Congratulations behaviorexplorehuman-pixel! 🎉
+# 🎉 Congratulations sehar-ali-dev! 🎉
 
 <img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
 
